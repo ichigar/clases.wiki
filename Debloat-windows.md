@@ -10,4 +10,4 @@ Se descargará y ejecutará un programa en el que podemos seleccionar los compon
 
 Seleccionando las opciones marcadas en la siguiente captura debería ser suficiente:
 
-![captura opciones debloat](imgs/debloat_options.png)
+![Captura debloat windows](https://github.com/ichigar/clases/src/tutoriales/imgs/debloat_options.png)
